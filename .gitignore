@@ -3,3 +3,9 @@ dist/
 .DS_Store
 human_feedback/**/*.zip
 *.tsbuildinfo
+
+# Agent Office files: machine-local, never committed
+AGENTS.md
+CLAUDE.md
+.agents/
+.claude/
